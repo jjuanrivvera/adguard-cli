@@ -55,6 +55,7 @@ signs:                          # cosign keyless (needs CI OIDC: permissions id-
       ]
 
 changelog:
+  use: github
   sort: asc
   groups:
     - title: Features
